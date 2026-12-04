@@ -12,32 +12,6 @@ Modern, multi-language subscription page templates for **3x-ui**. Dark glass des
   <img src="templates/glass-dark/Image_01.png" alt="Desktop preview of glass-dark" width="720">
 </p>
 
-<details>
-  <summary><strong>View mobile screenshots</strong></summary>
-  <br>
-  <table>
-    <tr>
-      <td align="center">
-        <img src="templates/glass-dark/Mobile01.jpg" alt="Mobile preview 1" width="180">
-      </td>
-      <td align="center">
-        <img src="templates/glass-dark/Mobile02.jpg" alt="Mobile preview 2" width="180">
-      </td>
-      <td align="center">
-        <img src="templates/glass-dark/Mobile03.jpg" alt="Mobile preview 3" width="180">
-      </td>
-    </tr>
-    <tr>
-      <td align="center">
-        <img src="templates/glass-dark/Mobile04.jpg" alt="Mobile preview 4" width="180">
-      </td>
-      <td align="center" colspan="2">
-        <img src="templates/glass-dark/Mobile05.jpg" alt="Mobile preview 5" width="180">
-      </td>
-    </tr>
-  </table>
-</details>
-
 ## Features
 
 - Multi-language interface: Persian, Arabic, Turkish, Russian, and English
@@ -134,32 +108,6 @@ Issues and pull requests are welcome.
 <p align="center">
   <img src="templates/glass-dark/Image_01.png" alt="پیش‌نمایش دسکتاپ قالب glass-dark" width="720">
 </p>
-
-<details>
-  <summary><strong>مشاهده تصاویر نسخه موبایل</strong></summary>
-  <br>
-  <table>
-    <tr>
-      <td align="center">
-        <img src="templates/glass-dark/Mobile01.jpg" alt="پیش‌نمایش موبایل ۱" width="180">
-      </td>
-      <td align="center">
-        <img src="templates/glass-dark/Mobile02.jpg" alt="پیش‌نمایش موبایل ۲" width="180">
-      </td>
-      <td align="center">
-        <img src="templates/glass-dark/Mobile03.jpg" alt="پیش‌نمایش موبایل ۳" width="180">
-      </td>
-    </tr>
-    <tr>
-      <td align="center">
-        <img src="templates/glass-dark/Mobile04.jpg" alt="پیش‌نمایش موبایل ۴" width="180">
-      </td>
-      <td align="center" colspan="2">
-        <img src="templates/glass-dark/Mobile05.jpg" alt="پیش‌نمایش موبایل ۵" width="180">
-      </td>
-    </tr>
-  </table>
-</details>
 
 ## امکانات
 
