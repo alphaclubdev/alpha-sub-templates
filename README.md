@@ -9,7 +9,7 @@ Modern, multi-language subscription page templates for **3x-ui**. Dark glass des
 ## Preview
 
 <p align="center">
-  <img src="templates/glass-dark/Image_01.png" alt="Desktop preview of glass-dark" width="720">
+  <img src="templates/glass-dark/Image_02.png" alt="Desktop preview of glass-dark" width="720">
 </p>
 
 ## Features
